@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 288" width="840" height="288" role="img" aria-label="n0c1or@sec — fastfetch">
+  <defs>
+    <linearGradient id="mono-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f6fc" />
+      <stop offset="100%" stop-color="#8b949e" />
+    </linearGradient>
+    <linearGradient id="slash-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1.1s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal frame -->
+  <rect x="0.5" y="0.5" width="839" height="287" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Title bar -->
+  <path d="M1 10 Q1 1 10 1 H830 Q839 1 839 10 V34 H1 Z" fill="#161b22" />
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#21262d" stroke-width="1" />
+  <circle cx="18" cy="17.5" r="5" fill="#ff5f56" />
+  <circle cx="36" cy="17.5" r="5" fill="#ffbd2e" />
+  <circle cx="54" cy="17.5" r="5" fill="#27c93f" />
+  <text x="420" y="21.5" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">n0c1or@sec: ~</text>
+
+  <!-- Command line 1 -->
+  <text x="24" y="61" class="mono" font-size="12.5">
+    <tspan fill="#f43f5e">❯</tspan>
+    <tspan fill="#e6edf3"> fastfetch</tspan>
+  </text>
+
+  <!-- Left column: Crisp architectural vector N0 monogram -->
+  <g transform="translate(40, 86)">
+    <!-- Subtle framing corner ticks -->
+    <g stroke="#30363d" stroke-width="1.2" fill="none">
+      <path d="M 0 12 L 0 0 L 12 0" />
+      <path d="M 164 0 L 176 0 L 176 12" />
+      <path d="M 0 100 L 0 112 L 12 112" />
+      <path d="M 164 112 L 176 112 L 176 100" />
+    </g>
+
+    <!-- Geometric N -->
+    <path d="M 28 88 L 28 24 L 40 24 L 68 68 L 68 24 L 80 24 L 80 88 L 68 88 L 40 44 L 40 88 Z" fill="url(#mono-grad-dark)" />
+
+    <!-- Geometric Slashed 0 -->
+    <path fill-rule="evenodd" d="M 106 24 H 138 L 148 34 V 78 L 138 88 H 106 L 96 78 V 34 Z M 111 35 L 108 38 V 74 L 111 77 H 133 L 136 74 V 38 L 133 35 Z" fill="url(#mono-grad-dark)" />
+    <!-- Crimson diagonal slash across 0 -->
+    <path d="M 101 84 L 143 28" stroke="url(#slash-dark)" stroke-width="7.5" stroke-linecap="square" />
+
+    <!-- Minimal hex caption -->
+    <text x="88" y="134" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.4" fill="#6e7681">4E 30 63 31 6F 72</text>
+  </g>
+
+  <!-- Right column: Pixel-aligned neofetch specs -->
+  <g transform="translate(264, 92)" class="mono" font-size="12.5">
+    <text x="0" y="0" font-weight="700">
+      <tspan fill="#f43f5e">n0c1or</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#58a6ff">sec</tspan>
+    </text>
+    <line x1="0" y1="12" x2="520" y2="12" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3" />
+
+    <text x="0" y="36" fill="#58a6ff" font-weight="600">Role</text>
+    <text x="72" y="36" fill="#6e7681">:</text>
+    <text x="86" y="36" fill="#e6edf3">Red Team · Pentest · Vuln Research</text>
+
+    <text x="0" y="57" fill="#58a6ff" font-weight="600">Core</text>
+    <text x="72" y="57" fill="#6e7681">:</text>
+    <text x="86" y="57" fill="#ffa657" font-weight="600">Binary Evasion · Webshell Bypass</text>
+
+    <text x="0" y="78" fill="#58a6ff" font-weight="600">Focus</text>
+    <text x="72" y="78" fill="#6e7681">:</text>
+    <text x="86" y="78" fill="#c9d1d9">AV/EDR Bypass · Loaders · Obfuscation</text>
+
+    <text x="0" y="99" fill="#58a6ff" font-weight="600">Targets</text>
+    <text x="72" y="99" fill="#6e7681">:</text>
+    <text x="86" y="99" fill="#c9d1d9">PE / Shellcode / Memory · Webshell / Traffic</text>
+
+    <text x="0" y="120" fill="#58a6ff" font-weight="600">Stack</text>
+    <text x="72" y="120" fill="#6e7681">:</text>
+    <text x="86" y="120" fill="#c9d1d9">Rust · C/C++ · Python · WinAPI</text>
+
+    <!-- Classic terminal palette swatches -->
+    <g transform="translate(0, 140)">
+      <rect x="0" y="0" width="24" height="12" rx="2" fill="#21262d" />
+      <rect x="28" y="0" width="24" height="12" rx="2" fill="#f43f5e" />
+      <rect x="56" y="0" width="24" height="12" rx="2" fill="#3fb950" />
+      <rect x="84" y="0" width="24" height="12" rx="2" fill="#d29922" />
+      <rect x="112" y="0" width="24" height="12" rx="2" fill="#58a6ff" />
+      <rect x="140" y="0" width="24" height="12" rx="2" fill="#bc8cff" />
+      <rect x="168" y="0" width="24" height="12" rx="2" fill="#39c5cf" />
+      <rect x="196" y="0" width="24" height="12" rx="2" fill="#e6edf3" />
+    </g>
+  </g>
+
+  <!-- Active bottom prompt -->
+  <text x="24" y="268" class="mono" font-size="13" fill="#f43f5e">❯</text>
+  <rect x="42" y="255" width="8.5" height="16" rx="1" fill="#e6edf3" class="cursor" />
+</svg>
